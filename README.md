@@ -1,5 +1,5 @@
 <div align="center">
 
 
-![](https://files.catbox.moe/8jx11a.jpg)
+![](https://files.catbox.moe/qw7dsh.webp)
 
